@@ -11,8 +11,6 @@ Build a simple Unix shell in C that mimics the Bourne shell style.
 
 - Parse and execute commands using `fork`, `execvp`, and `wait`
 - Support background execution with `&`
-- Support pipes (`|`) between up to 3 commands
-- Support output redirection with `>`
 - Implement a `history` command backed by a `.myhistory` file (max `MAX_HISTORY` entries)
 - `history N` shows the last N commands
 - `erase history` clears the history file
@@ -26,6 +24,6 @@ Build a simple Unix shell in C that mimics the Bourne shell style.
 ## Build & Run
 
 ```bash
-cc -Wall -Wextra -std=c11 -o prog2 prog2.c
-./prog2
+cc -Wall -Wextra -std=c11 -o prog1 prog1.c
+./prog1
 ```
