@@ -1,5 +1,6 @@
 # Project 1 — Simple Shell
 
+**Student:** Ananya Rajgaria  
 **Course:** CSC 251 — Computer Systems II (Spring 2026)
 
 ## Assignment
@@ -25,6 +26,6 @@ Build a simple Unix shell in C that mimics the Bourne shell style.
 ## Build & Run
 
 ```bash
-gcc -o shell shell.c
-./shell
+cc -Wall -Wextra -std=c11 -o prog2 prog2.c
+./prog2
 ```

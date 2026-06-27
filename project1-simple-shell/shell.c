@@ -1,3 +1,12 @@
+/*
+ * Ananya Rajgaria
+ * CSC 251 — Computer Systems II
+ * Spring 2026
+ * Project 1 — Simple Shell
+ *
+ * Compile: cc -Wall -Wextra -std=c11 -o prog2 prog2.c
+ */
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
